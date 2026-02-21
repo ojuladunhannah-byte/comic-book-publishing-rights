@@ -1,0 +1,1 @@
+# comic-book-publishing-rights
